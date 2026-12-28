@@ -1,15 +1,15 @@
 <a href="https://danyalmubashir.github.io/">
 <picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/walk-still.jpg">
-<img src="assets/walk.webp" width="100%" alt="A small character and a black cat walk down a street from an office at 9 am, through a park at sunset, to a neon arcade at night.">
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/flip-still.jpg">
+<img src="assets/flip.webp" width="100%" alt="A giant coin with offices, a school and a phone box on it. It flips, a small character and a black cat jump, and they land on the other side among arcade cabinets.">
 </picture>
 </a>
 
 # Hi, I'm Danyal
 
-AI strategy consultant by day. After dark I'm [Xeurik Games](https://xeurik-games.github.io/), where I've been making games since 2018.
+AI strategy consultant by day. After dark I'm [Xeurik Games](https://xeurik-games.github.io/), and I've been making games since 2018.
 
-The street up there is my portfolio, and you can **[walk down it yourself](https://danyalmubashir.github.io/)**. The day job is on the left, the games are on the right, and the sun sets as you go. Kick the ball.
+The coin up there is my portfolio, and you can **[flip it yourself](https://danyalmubashir.github.io/)**. Heads is the day job, tails is the games. Kick the ball.
 
 ## Games
 
@@ -22,6 +22,17 @@ The street up there is my portfolio, and you can **[walk down it yourself](https
 <a href="https://xeurik-games.github.io/#gig-pet"><img src="assets/gig-pet.webp" width="24%" alt="Gig Pet, a pixel cat on iPhone and Android"></a>
 <a href="https://xeurik-games.github.io/#stormrift"><img src="assets/stormrift.webp" width="24%" alt="Stormrift, a magic survivor, coming to Android"></a>
 <a href="https://xeurik-games.github.io/#progress-singularity"><img src="assets/progress-singularity.webp" width="24%" alt="Progress Singularity, an idle game where you are the AI, on iPhone and Android"></a>
+</p>
+
+## Simulated Seeds
+
+My [YouTube channel](https://www.youtube.com/@simulatedseeds). I build small simulated worlds, fill them with animals, bacteria or AI villagers, change one thing, and film what they do about it.
+
+<p>
+<a href="https://www.youtube.com/watch?v=o-RN7P74OsU"><img src="assets/seeds-o-RN7P74OsU.jpg" width="24%" alt="Video: I Let Evolution Design a Predator. Then I Blindfolded It."></a>
+<a href="https://www.youtube.com/watch?v=ObK20OI2INk"><img src="assets/seeds-ObK20OI2INk.jpg" width="24%" alt="Video: Evolution Turned My Top Predator Into a Rock"></a>
+<a href="https://www.youtube.com/watch?v=UX8yzNryK6k"><img src="assets/seeds-UX8yzNryK6k.jpg" width="24%" alt="Video: My AI Villagers Stole More When I Added Police"></a>
+<a href="https://www.youtube.com/watch?v=S_jE-9uSltg"><img src="assets/seeds-S_jE-9uSltg.jpg" width="24%" alt="Video: I Tried to Delete Cats From an AI Image Generator"></a>
 </p>
 
 ## Open source
