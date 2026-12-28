@@ -1,7 +1,7 @@
 <a href="https://danyalmubashir.github.io/">
 <picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/flip-still.jpg">
-<img src="assets/flip.webp" width="100%" alt="A giant coin with offices, a school and a phone box on it. It flips, a small character and a black cat jump, and they land on the other side among arcade cabinets.">
+<img src="assets/flip.webp" width="100%" alt="A giant coin with KPMG, McKinsey, LUMS and FAST on it. It flips, a small character and a black cat jump, and they land on the other side between a giant television and a giant arcade machine.">
 </picture>
 </a>
 
@@ -9,7 +9,7 @@
 
 AI strategy consultant by day. After dark I'm [Xeurik Games](https://xeurik-games.github.io/), and I've been making games since 2018.
 
-The coin up there is my portfolio, and you can **[flip it yourself](https://danyalmubashir.github.io/)**. Heads is the day job, tails is the games. Kick the ball.
+The coin up there is my portfolio, and you can **[flip it yourself](https://danyalmubashir.github.io/)**. Heads is the day job, tails is YouTube and games. Pick a place and one of the agents will bring it to you.
 
 ## Games
 
