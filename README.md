@@ -34,4 +34,4 @@ I play PC games on an Android phone, which goes about as smoothly as it sounds. 
 
 ## Say hi
 
-[LinkedIn](https://www.linkedin.com/in/danyal-mubashir) · [Discord](https://discord.gg/SkzYmR8vNn) · [Email](mailto:danyal.mubashir2@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/danyal-mubashir) · [Discord](https://discord.gg/SkzYmR8vNn)
